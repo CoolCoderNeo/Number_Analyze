@@ -1,0 +1,386 @@
+import java.util.*;
+class Number_Analyzer
+{
+    public static void main (String [] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number:  ");
+        int no,d,num,s=0,p=1,n1,n2,n3,n4,n5,n6,n7,n8,n9,n10,n11,n12,n13,n14,n15,n16,n17,n18,n19,n20,n21,n22,n23,n24,n25,n26,n27,n28,n29,n30,sq,sq1,i,f,r=0,c=0,k=0,d1=0,c1=0,c2=0,x,y,m1,m2,m3,sq1,j;
+        String m,mr,mt;
+        no = sc.nextInt();
+        num = n1=n2=n3=n4=n5=n6=n7=n8=n9=n10=n11=n12=n13=n14=n15=n16=n17=n18=n19=n20=n21=n22=n23=n24=n25=n26=n27=n28=n29=n30=no;
+        if(no%7==0 || no%10==7)
+            System.out.println("Buzz Number.");
+        
+        if(no>9)
+        while(no>0)
+        {
+            d = no%10;
+            s=s+d;
+            p=p*d;
+            no = no/10;
+        }
+        if((s+p)==num)
+            System.out.println("Special 2 digit Number.");
+        else
+            System.out.println("Not Special 2 digit Number.");
+        
+        while(num>0)
+        {
+            d = num%10;
+            s+=d;
+            p*=d;
+            num = num/10;
+        }
+        if(s==p)
+            System.out.println("Spy Number.");
+        else
+            System.out.println("Not Spy Number.");
+        
+        while(n1>0)
+        {
+            d = n1%10;
+            s+=d;
+            n1 = n1/10;
+        }
+        if(n2%s==0)
+            System.out.println("Harshad Number.");
+        else
+            System.out.println("Not Harshad Number.");
+
+        sq=n3*n3;
+        while(sq>0)
+        {
+            d = sq%10;
+            s+=d;
+            sq = sq/10;
+        }
+        if(s==n3)
+            System.out.println("Neon Number.");
+        else
+            System.out.println("Not Neon Number.");
+
+        while(n4>0)
+        {
+            d = n4%10;
+        for(i=1;i<=d;i++)
+        {
+            f*=d;
+            s+=d;
+        }
+        if(s==n4)
+            System.out.println("Strong Number.");
+        else
+            System.out.println("Not Strong Number.");
+
+        for(i=1;i<=n5;i++)
+        {
+            if(i*(i+1)==n5)
+            {
+                System.out.println("Pronic Number.");
+                break;
+            }
+        }
+        if(i*(i+1)!=n5)
+            System.out.println("Not Pronic Number.");
+
+        for(i=1;i<n6;i++)
+        {
+            if(n6%i==0)
+                s+=i;
+        }
+        if(s==n6)
+            System.out.println("Perfect Number.");
+        else
+            System.out.println("Not Perfect Number.");  
+        
+        for(i=0;i<=n6;i++)
+        {
+            if(n6%i==0)
+                c++;
+        }
+        if(c==2)
+            System.out.println("Prime Number.");
+        else 
+            System.out.println("Not a prime number.");
+        int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+        while(n6>0)
+        {
+            d=n6%10;
+            r=r*10+d;
+            n6/=10;
+        }
+        for(i=0;i<=n6;i++)
+        {
+            if(n6%i==0)
+                c++;
+        }
+        if(c==2)
+        {
+            for(i=0;i<=r;i++)
+            {
+                if(r%i==0)
+                    k++;
+            }
+            if(k==2)
+                System.out.println("Emirp Number");
+            else
+                System.out.println("Not an Emirp Number.");
+        }
+        else 
+            System.out.println("Not a prime number.");
+        int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+        sq= n7*n7;
+        while(sq>0)
+        {
+            d=sq%10;
+            if(d==5)
+            {
+                k=1;
+                break;
+            }
+            sq/=10;
+        }
+        if(k==1)
+            System.out.println("Automorphic Number.");
+        else 
+            System.out.println("Not an Automorphic Number.");
+        int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+        while(n8>0)
+        {
+            d1++;
+            n8/=10;
+        }
+        while(n9>0)
+        {
+            d= n9%10;
+            s+=(int)Math.pow(d,d1);
+            n9/=10;
+        }
+        if(s==n10)
+            System.out.println("Armstrong Number.");
+        else
+            System.out.println("Not an Armstrong Number.");
+        int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+        while(n11>9)
+        {
+            s=0;
+            while(n11>0)
+            {
+                d=n11%10;
+                s+=d*d;
+                n11/=10;
+            }
+            n11=s;
+        }
+        if(s==1)
+            System.out.println("Happy Number");
+        else 
+            System.out.println("Not a Happy Number.");
+        int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+        while(n12>9)
+        {
+            s=0;
+            while(n12>0)
+            {
+                d=n12%10;
+                s+=d;
+                n12/=10;
+            }
+            n12=s;
+        }
+        if(s==1)
+            System.out.println("Magic Number.");
+        else
+            System.out.println("Not a Magic Number.");
+        int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+        while(n13>0)
+        {
+            c1++;
+            n13/=10;
+        }
+        while(n14>0)
+        {
+            d=n14%10;
+            c--;
+            if(c>1)
+            {
+                if(d==0)
+                {
+                    k=1;
+                    break;
+                }
+            }
+            n14/=10;
+        }
+        if(k==1)
+            System.out.println("Duck Number.");
+        else
+            System.out.println("Not a Duck Number.");
+        int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+        while(n15>0)
+            {
+                c1++;
+                n15/=10;
+            }
+            if(c1%2==0)
+                {
+                    x=n16%(int)Math.pow(10,c1/2);
+                    y=n16/(int)Math.pow(10,c1/2);
+                    s=x+y;
+                    sq=s*s;
+                    if(sq==n16)
+                        System.out.println("Tech Number.");
+                    else
+                        System.out.println("Not a Tech Number.");
+                }
+                else
+                    System.out.println("Not a Tech Number because it is not an even digit number.");
+                int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+        while(n17>0)
+            {
+                d=n17%10;
+                c1++;
+                s+=(int)Math.pow(d,c1);
+                n17/=10;
+            }        
+            if(s==n18)
+                System.out.println("Disarium Number.");
+            else
+                System.out.println("Not a Disarium Number.");
+            int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+            for(i=1;i<=n18;i++)
+            {
+                if(n18%i==0)
+                    s+=i;
+            }
+            if(s>n18)
+                System.out.println("Abundant Number.");
+            else
+                System.out.println("Not an Abundant Number.");
+            int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+            while(n18>0)
+            {
+                c1++;
+                n18/=10;
+            }
+            if(c1>=3)
+            {
+                m1=n19*1;
+                m2=n19*2;
+                m3=n19*3;
+                m=Integer.toString(m1)+Integer.toString(m2)+Integer.toString(m3);
+                for(i=0;i<m.length();i++)
+                {
+                    c++;
+                    if(m.charAt(i)==c)
+                    continue;
+                    else
+                    {
+                        k=1;
+                        break;
+                    }
+                }
+                if(k==1)
+                    System.out.println("Not a fascinating number.");
+                else
+                    System.out.println("Fascinating Number.");
+            }
+            int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+            mr=Integer.toString(n19);
+            mt=mr+mr+mr;
+            for(i=0;i<mt.length();i++)
+            {
+                c++;
+                if(mt.charAt(i)!=c)
+                continue;
+                else
+                {
+                    k=1;
+                    break;
+                }
+            }
+            if(k==1)
+                System.out.println("Not a Bouncy number.");
+            else
+                System.out.println("Bouncy Number.");
+            int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+
+            while(n19>0)
+            {
+                d=n19%10;
+                r= r*10+d;
+                n19/=10;
+            }
+            if(r==n20)
+                System.out.println("Palindrome Number.");
+            else
+                System.out.println("Not a Palindrome Number.");
+            int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+            sq=n20*n20;
+            while(n20>0)
+            {
+                d=n20%10;
+                r= r*10+d;
+                n20/=10;
+            }
+            sq1=r*r;
+            while(sq1>0)
+            {
+                d=sq1%10;
+                r= r*10+d;
+                sq1/=10;
+            }
+            if(sq==r)
+                System.out.println("Adam Number.");
+            else
+                System.out.println("Not an Adam Number.");
+            int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+            int s1,s2,s3=0;
+            while(n21>0)
+            {
+                d=n21%10;
+                s+=d;
+                n21/=10;
+            }
+            int c3=0;
+            for(i=0;i<=n22;i++)
+            {
+                s1=s2=i;
+                if(n22%i==0)
+                {
+                    for(j=1;j<=i;j++)
+                    {
+                        if(i%j==0)
+                            c1++;
+
+                    }
+                    if(c1==2)
+                    {
+                        while(s1>0)
+                        {
+                            c3++;
+                            s1/=10;
+                        }
+                        if(c3>1)
+                        {
+                            while(s2>0)
+                            {
+                                d=s2%10;
+                                s3+=d;
+                                s2/=10;
+                            }
+                        }
+                        else
+                            s3+=i;
+                    }
+                }
+                }
+            if(s==s3)
+                System.out.println("Smith Number.");
+            else
+                System.out.println("Not a Smith Number.");
+            int r=0,c=0,k=0,d1=0,c1=0,c2=0;
+        }
+    }
+}
